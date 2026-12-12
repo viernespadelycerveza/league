@@ -39,6 +39,13 @@
       "role": "Amigo de Jorge",
       "photo": "images/placeholder.svg",
       "description": "Buena colocación de bola."
+    },
+{
+      "id": "fernando",
+      "name": "Fernando",
+      "role": "Por 4 con facilidad",
+      "photo": "images/placeholder.svg",
+      "description": "Buena colocación de bola."
     }	
   ],
   "matches": [
@@ -275,6 +282,63 @@
         [4,6],[6,3],[6,4]
       ],
       "winner": "A"
+    }
+,
+{
+      "id": 14,
+      "title": "Jornada 14",
+      "date": "2026-11-10",
+      "court": "Polideportivo",
+      "teamA": [
+        "antonio",
+        "javi"
+      ],
+      "teamB": [
+        "jorge",
+        "fernando"
+      ],
+      "sets": [
+        [6,3],[3,6],[3,6],[2,6]
+      ],
+      "winner": "B"
+    }
+,
+{
+      "id": 15,
+      "title": "Jornada 15",
+      "date": "2026-12-08",
+      "court": "Urba Jorge",
+      "teamA": [
+        "antonio",
+        "javi"
+      ],
+      "teamB": [
+        "jorge",
+        "luismi"
+      ],
+      "sets": [
+        [8,6],[6,3],[6,4]
+      ],
+      "winner": "A"
+    }
+,
+{
+      "id": 16,
+      "title": "Jornada 16",
+      "date": "2026-12-11",
+      "court": "Urba Jorge",
+      "teamA": [
+        "antonio",
+        "javi"
+      ],
+      "teamB": [
+        "jorge",
+        "pablo"
+      ],
+      "sets": [
+        [6,3],[4,6],[4,6]
+      ],
+      "winner": "B"
     }
   ]
 }
